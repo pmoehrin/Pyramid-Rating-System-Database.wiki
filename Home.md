@@ -1,0 +1,1 @@
+Welcome to the Pyramid-Rating-System-Database wiki!
